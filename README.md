@@ -8,7 +8,7 @@ The product in it, Prepwell (prep lists and supplier orders for small kitchens),
 
 ![starter-saas-landing screenshot](docs/screenshot.png)
 
-Live demo: <DEMO_URL>
+Live demo: https://saas-landing.demo.logicpacks.io/
 
 Open as a pack: https://logicpacks.io/Tech-Realm/starter-saas-landing
 
