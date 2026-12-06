@@ -104,3 +104,7 @@ The repo carries a Super Skill for agents: `.logicpacks/skills/make-it-look-grea
 ## License
 
 MIT. Fonts (Bricolage Grotesque, Geist) are under the SIL Open Font License 1.1, see `assets/fonts/LICENSE.txt`.
+
+## Deploy in one command
+
+`./deploy.sh` publishes the site to Cloudflare Pages in your own account (it copies only the served files into `dist/`). Any static host works too.
