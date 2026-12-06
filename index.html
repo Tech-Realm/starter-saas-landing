@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'none'; base-uri 'none'; manifest-src 'self'">
+<title>Prepwell: Prep lists and supplier orders for small kitchens</title>
+<meta name="description" content="Prepwell is a placeholder product for this template: it turns sales and bookings into a daily prep list, par-level counts and a supplier order.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f8f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1512" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Prepwell: Prep lists and supplier orders for small kitchens">
+<meta property="og:description" content="Prepwell is a placeholder product for this template: it turns sales and bookings into a daily prep list, par-level counts and a supplier order.">
+<meta property="og:url" content="https://example.com/">
+<meta property="og:image" content="https://example.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Prepwell: Prep lists and supplier orders for small kitchens">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/theme.js"></script>
+</head>
+<body>
+<svg width="0" height="0" class="sprite" aria-hidden="true" focusable="false"><defs><symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 13 9 5 9-5"/></symbol><symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol><symbol id="i-repeat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11V9a3 3 0 0 1 3-3h11l-3-3"/><path d="M20 13v2a3 3 0 0 1-3 3H6l3 3"/></symbol><symbol id="i-list" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></symbol><symbol id="i-gauge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17a8 8 0 1 1 16 0"/><path d="m12 17 4-5"/></symbol><symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h11v10H2zM13 9h4l3 3v4h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></symbol><symbol id="i-bin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol><symbol id="i-coin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M14.5 9.5C14 8.5 13 8 12 8c-1.5 0-2.5.8-2.5 2s1 1.7 2.5 2 2.5.8 2.5 2-1 2-2.5 2c-1 0-2-.5-2.5-1.5M12 6v2M12 16v2"/></symbol><symbol id="i-people" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14c2.5 0 4 2 4 5"/></symbol><symbol id="i-register" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h12v6H6zM4 10h16v10H4zM8 14h2M12 14h2M8 17h2M12 17h2"/></symbol><symbol id="i-ledger" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18H6zM9 8h6M9 12h6M9 16h3"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></symbol><symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11h-9l-4 4v-4H4z"/></symbol><symbol id="i-sheet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM4 10h16M4 15h16M10 4v16"/></symbol><symbol id="i-bike" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="16" r="3"/><circle cx="18" cy="16" r="3"/><path d="m6 16 4-7h5l3 7M10 9H8"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7"/></symbol><symbol id="i-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 12h10"/></symbol><symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></symbol><symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></symbol><symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol><symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M18 6 6 18"/></symbol><symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="3.5"/><path d="M5 20c0-3.9 3.1-7 7-7s7 3.1 7 7"/></symbol></defs></svg>
+
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar"><p>Template demo: Prepwell is a fictional product. Replace every word in content.js.</p></div>
+<header class="site-header">
+  <div class="wrap bar-row">
+    <a class="brand" href="index.html" aria-label="Prepwell home"><svg class="mark" width="28" height="28" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="9" fill="var(--accent)"/><path d="M11 24V8.5h5.2a4.6 4.6 0 0 1 0 9.2H11" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M20.5 7.5c3 .3 4.6 2.3 4.6 4.8-3 0-4.9-1.7-4.6-4.8Z" fill="#fff" opacity=".9"/></svg><span>Prepwell</span></a>
+    <nav id="site-nav" class="nav" aria-label="Main">
+      <ul><li><a href="index.html#features">Features</a></li><li><a href="index.html#how">How it works</a></li><li><a href="index.html#integrations">Integrations</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="index.html#faq">FAQ</a></li></ul>
+      <a class="btn btn-ink nav-cta" href="index.html#waitlist">Join the waitlist</a>
+    </nav>
+    <button class="icon-btn" type="button" data-theme-toggle aria-label="Dark mode" aria-pressed="false"><svg class="ico moon" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-moon"/></svg><svg class="ico sun" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-sun"/></svg></button>
+    <button class="icon-btn menu-btn" type="button" data-menu-button aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg></button>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero">
+  <div class="wrap hero-in">
+    <p class="badge"><span class="dot"></span>Early access is open</p>
+    <h1>Know what to prep before the doors open</h1>
+    <p class="lede hero-lede">Prepwell reads yesterday's sales and tomorrow's bookings, then writes the prep list, the stock count and the supplier order for you.</p>
+    <div class="cta-row">
+      <a class="btn btn-ink btn-lg" href="index.html#waitlist">Join the waitlist</a>
+      <a class="btn btn-ghost btn-lg" href="index.html#how">See how it works</a>
+    </div>
+    <p class="fine">Free for one kitchen. No card needed.</p>
+  </div>
+  <div class="wrap hero-mock">
+<div class="mock" role="img" aria-label="Preview of the product: a prep list with stock levels and a supplier order draft">
+  <div class="mock-in" aria-hidden="true">
+    <div class="mock-bar"><span class="dots"><i></i><i></i><i></i></span><span class="mock-title">Prepwell / Tuesday prep</span><span class="mock-chip">Forecast: 86 covers</span></div>
+    <div class="mock-body">
+      <div class="mock-side">
+        <span class="on"><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-list"/></svg>Today</span><span><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-gauge"/></svg>Stock</span><span><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-truck"/></svg>Orders</span><span><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-coin"/></svg>Recipes</span><span><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-bin"/></svg>Waste</span>
+      </div>
+      <div class="mock-main">
+        <div class="mock-head"><strong>Prep list</strong><span class="muted">5 of 12 items shown</span></div>
+        <ul class="prep-rows">
+          <li class="prep-row r0"><span class="chk"></span><span class="nm">Chicken stock<small>L</small></span><span class="bar warn"><i data-w="40"></i></span><span class="qty">8 / 20</span><span class="pill warn">Prep 12 L</span></li><li class="prep-row r1"><span class="chk"></span><span class="nm">Focaccia dough<small>kg</small></span><span class="bar ok"><i data-w="85"></i></span><span class="qty">26 / 30</span><span class="pill ok">On par</span></li><li class="prep-row r2"><span class="chk"></span><span class="nm">Pickled red onion<small>jar</small></span><span class="bar low"><i data-w="15"></i></span><span class="qty">1 / 6</span><span class="pill low">Low</span></li><li class="prep-row r3"><span class="chk"></span><span class="nm">Basil oil<small>L</small></span><span class="bar ok"><i data-w="100"></i></span><span class="qty">4 / 4</span><span class="pill ok">On par</span></li><li class="prep-row r4"><span class="chk"></span><span class="nm">Braised short rib<small>kg</small></span><span class="bar warn"><i data-w="40"></i></span><span class="qty">7 / 18</span><span class="pill warn">Prep 11 kg</span></li>
+        </ul>
+      </div>
+      <div class="mock-aside">
+        <div class="mock-head"><strong>Order draft</strong><span class="pill ok">Wed</span></div>
+        <p class="muted sm">Fenwick Produce, cut-off 4 pm</p>
+        <dl class="lines">
+          <div><dt>Basil, 3 bunches</dt><dd>$9.60</dd></div>
+          <div><dt>Shallots, 5 kg</dt><dd>$14.25</dd></div>
+          <div><dt>Lemons, 1 case</dt><dd>$22.00</dd></div>
+          <div class="tot"><dt>Total</dt><dd>$45.85</dd></div>
+        </dl>
+        <span class="mock-btn">Review order</span>
+      </div>
+    </div>
+  </div>
+</div></div>
+</section>
+
+<section class="logos" aria-labelledby="logos-t">
+  <div class="wrap">
+    <p id="logos-t" class="logos-title">Placeholder logos. Replace with customers you can name.</p>
+    <ul class="logo-row"><li class="wm wm-serif">Northgate Bakehouse</li><li class="wm wm-light">tin &amp; thistle</li><li class="wm wm-wide">OKRA STREET</li><li class="wm wm-script">Lantern Row</li><li class="wm wm-bold">Marrow+Co</li></ul>
+  </div>
+</section>
+
+<section class="sec" id="why">
+  <div class="wrap">
+    <div class="sec-head " data-reveal><h2>Most kitchens run on three notebooks and a good memory</h2><p class="lede">The work is not cooking. It is knowing how much to cook, what to buy and who does what, every single day.</p></div>
+    <ul class="grid3 problems">
+      <li class="card" data-reveal data-d="0"><svg class="ico tile" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-layers"/></svg><h3>Counts live in too many places</h3><p>Stock sits on a clipboard, a spreadsheet and somebody's phone, and none of them agree on Friday.</p></li><li class="card" data-reveal data-d="1"><svg class="ico tile" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><h3>Orders are placed from memory</h3><p>The supplier cut-off is 4 pm, the walk-in is already crowded, and the order is a guess.</p></li><li class="card" data-reveal data-d="2"><svg class="ico tile" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-repeat"/></svg><h3>Prep follows habit, not demand</h3><p>The same 40 litres of stock get made every Monday, whether or not Tuesday is busy.</p></li>
+    </ul>
+    <ul class="stats" data-reveal>
+      <li><strong>3 h</strong><span>a week typically spent on ordering by hand</span></li><li><strong>12%</strong><span>of purchased food that ends in the bin</span></li><li><strong>1</strong><span>list the whole team works from</span></li>
+    </ul>
+    <p class="sample-note">Sample figures: replace with numbers you have measured.</p>
+    <p class="callout" data-reveal>Prepwell turns one morning of guesswork into a list the whole kitchen can follow.</p>
+  </div>
+</section>
+
+<section class="sec sec-tint" id="features">
+  <div class="wrap">
+    <div class="sec-head " data-reveal><h2>Everything the morning shift needs</h2><p class="lede">Six tools that share one set of numbers, so the list on the pass matches the order in the inbox.</p></div>
+    <ul class="grid3 feats">
+      <li class="card feat" data-reveal data-d="0"><div class="frag" aria-hidden="true"><ul class="frag-list"><li><span class="chk done"></span>Stock, 12 L<span class="muted">Done</span></li><li><span class="chk"></span>Slice shallots<span class="muted">Due 10:30</span></li><li><span class="chk"></span>Proof focaccia<span class="muted">Due 11:00</span></li></ul></div><div class="feat-copy"><svg class="ico tile sm" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-list"/></svg><h3>Daily prep list</h3><p>Built from forecast covers and what is already on the shelf. Tick things off as they are done.</p></div></li><li class="card feat" data-reveal data-d="1"><div class="frag" aria-hidden="true"><div class="frag-bars"><div><span>Basil</span><span class="bar ok"><i data-w="100"></i></span></div><div><span>Lemons</span><span class="bar ok"><i data-w="60"></i></span></div><div><span>Shallots</span><span class="bar low"><i data-w="20"></i></span></div></div></div><div class="feat-copy"><svg class="ico tile sm" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-gauge"/></svg><h3>Par levels</h3><p>Set a target once. Anything running under it turns amber before it turns into an emergency.</p></div></li><li class="card feat" data-reveal data-d="2"><div class="frag" aria-hidden="true"><div class="frag-order"><div class="row"><strong>Fenwick Produce</strong><span class="pill ok">Wed</span></div><div class="row muted"><span>14 lines</span><span>$212.40</span></div><div class="row"><strong>Harbour Dairy</strong><span class="pill warn">Today 4 pm</span></div><div class="row muted"><span>6 lines</span><span>$96.10</span></div></div></div><div class="feat-copy"><svg class="ico tile sm" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-truck"/></svg><h3>Supplier orders</h3><p>One draft per supplier, split by delivery day, ready to review and send in a minute.</p></div></li><li class="card feat" data-reveal data-d="0"><div class="frag" aria-hidden="true"><svg class="frag-chart" viewBox="0 0 220 88" width="220" height="88" role="img" aria-label="Sample bars of waste by weekday"><g fill="color-mix(in srgb, var(--accent) 28%, transparent)"><rect x="8" y="46" width="22" height="34" rx="4"/><rect x="42" y="30" width="22" height="50" rx="4"/><rect x="76" y="52" width="22" height="28" rx="4"/><rect x="110" y="22" width="22" height="58" rx="4"/><rect x="144" y="40" width="22" height="40" rx="4"/><rect x="178" y="56" width="22" height="24" rx="4"/></g><rect x="110" y="22" width="22" height="58" rx="4" fill="var(--accent)"/></svg></div><div class="feat-copy"><svg class="ico tile sm" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-bin"/></svg><h3>Waste log</h3><p>Log a bin run in two taps. See which items you over-prepare, and by how much.</p></div></li><li class="card feat" data-reveal data-d="1"><div class="frag" aria-hidden="true"><div class="frag-cost"><div class="big">74%</div><div><strong>Margin on Short rib plate</strong><span class="muted sm">Plate cost $6.80, menu price $26</span></div><div class="stack"><i class="a" data-w="55"></i><i class="b" data-w="30"></i><i class="c" data-w="15"></i></div></div></div><div class="feat-copy"><svg class="ico tile sm" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-coin"/></svg><h3>Recipe costing</h3><p>Plate cost updates when an ingredient price changes, so the menu margin is never a surprise.</p></div></li><li class="card feat" data-reveal data-d="2"><div class="frag" aria-hidden="true"><ul class="frag-notes"><li><span class="av">A</span><span><strong>Opening</strong> Walk-in compressor is loud, check it.</span></li><li><span class="av alt">B</span><span><strong>Close</strong> 86 the lamb until Thursday.</span></li></ul></div><div class="feat-copy"><svg class="ico tile sm" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-people"/></svg><h3>Shift handoff</h3><p>Notes, allergens and 86'd items travel with the list, from the morning shift to close.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="how">
+  <div class="wrap">
+    <div class="sec-head " data-reveal><h2>From first import to first list in an afternoon</h2><p class="lede">No training day. Bring your menu and the stock you already count.</p></div>
+    <ol class="steps">
+      <li data-reveal data-d="0"><span class="step-n" aria-hidden="true">1</span><h3>Bring your menu and stock</h3><p>Paste a spreadsheet or connect your till. Prepwell matches dishes to ingredients and asks about the gaps.</p></li><li data-reveal data-d="1"><span class="step-n" aria-hidden="true">2</span><h3>Set par levels once</h3><p>Pick a target for each item. Start rough; the suggested levels sharpen as real sales come in.</p></li><li data-reveal data-d="2"><span class="step-n" aria-hidden="true">3</span><h3>Open the morning list</h3><p>Prep, counts and orders are waiting. Change anything, and the rest of the day adjusts around it.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec sec-tint" id="integrations">
+  <div class="wrap">
+    <div class="sec-head " data-reveal><h2>Plays well with the tools you already pay for</h2><p class="lede">Connectors are grouped by the job they do. Swap these for the real ones you build.</p></div>
+    <ul class="int-grid">
+      <li data-reveal data-d="0"><svg class="ico tile" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-register"/></svg><div><strong>Point of sale</strong><span>Sales by item</span></div></li><li data-reveal data-d="1"><svg class="ico tile" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-ledger"/></svg><div><strong>Accounting</strong><span>Purchase invoices</span></div></li><li data-reveal data-d="2"><svg class="ico tile" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-truck"/></svg><div><strong>Suppliers</strong><span>Order sheets</span></div></li><li data-reveal data-d="3"><svg class="ico tile" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-calendar"/></svg><div><strong>Bookings</strong><span>Covers ahead</span></div></li><li data-reveal data-d="0"><svg class="ico tile" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-chat"/></svg><div><strong>Team chat</strong><span>Shift notices</span></div></li><li data-reveal data-d="1"><svg class="ico tile" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-sheet"/></svg><div><strong>Spreadsheets</strong><span>Import and export</span></div></li><li data-reveal data-d="2"><svg class="ico tile" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-bike"/></svg><div><strong>Delivery apps</strong><span>Online orders</span></div></li><li data-reveal data-d="3"><svg class="ico tile" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-coin"/></svg><div><strong>Payroll</strong><span>Hours and rotas</span></div></li>
+    </ul>
+    <p class="sample-note center">Generic category icons. No third-party logos are used in this template.</p>
+  </div>
+</section>
+
+<section class="sec" id="pricing">
+  <div class="wrap">
+    <div class="sec-head " data-reveal><h2>Pricing that grows with the kitchen</h2><p class="lede">Start free. Move up when you run more than one site.</p></div>
+    <div class="billing" data-billing data-cycle="monthly" role="radiogroup" aria-label="Billing period" data-reveal>
+      <button type="button" role="radio" aria-checked="true" data-cycle-btn="monthly">Monthly</button>
+      <button type="button" role="radio" aria-checked="false" tabindex="-1" data-cycle-btn="yearly">Yearly <small>2 months free</small></button>
+    </div>
+    <ul class="plans">
+      <li class="plan" data-plan="pantry" data-reveal data-d="0">
+        <div class="plan-top"><h3>Pantry</h3></div>
+        <p class="muted">For one kitchen finding its feet.</p>
+        <p class="price"><span class="amt" data-price>Free</span> <span class="per" data-per></span></p>
+        <p class="billed" data-billed>No card needed</p>
+        <a class="btn btn-ghost block" href="index.html#waitlist">Start free</a>
+        <ul class="ticks"><li><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>1 kitchen</li><li><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>50 tracked items</li><li><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Daily prep list</li><li><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Waste log</li></ul>
+      </li><li class="plan featured" data-plan="kitchen" data-reveal data-d="1">
+        <div class="plan-top"><h3>Kitchen</h3><span class="pill ok">Recommended</span></div>
+        <p class="muted">For a busy kitchen that orders weekly.</p>
+        <p class="price"><span class="amt" data-price>$29</span> <span class="per" data-per>/ month</span></p>
+        <p class="billed" data-billed>Billed monthly</p>
+        <a class="btn btn-accent block" href="index.html#waitlist">Join the waitlist</a>
+        <ul class="ticks"><li><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Up to 3 kitchens</li><li><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Unlimited items</li><li><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Par alerts and supplier orders</li><li><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Recipe costing</li></ul>
+      </li><li class="plan" data-plan="group" data-reveal data-d="2">
+        <div class="plan-top"><h3>Group</h3></div>
+        <p class="muted">For owners who run several sites.</p>
+        <p class="price"><span class="amt" data-price>$79</span> <span class="per" data-per>/ month</span></p>
+        <p class="billed" data-billed>Billed monthly</p>
+        <a class="btn btn-ghost block" href="index.html#waitlist">Talk to us</a>
+        <ul class="ticks"><li><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Unlimited kitchens</li><li><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Roles and permissions</li><li><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Cross-site reports</li><li><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Priority support</li></ul>
+      </li>
+    </ul>
+    <noscript><p class="sample-note center">Yearly pricing: Kitchen $290 a year, Group $790 a year.</p></noscript>
+    <div class="table-wrap" data-reveal>
+      <table class="compare">
+        <caption>Compare plans</caption>
+        <thead><tr><th scope="col"><span class="sr">Feature</span></th><th scope="col">Pantry</th><th scope="col">Kitchen</th><th scope="col">Group</th></tr></thead>
+        <tbody><tr><th scope="row">Kitchens</th><td>1</td><td>3</td><td>Unlimited</td></tr><tr><th scope="row">Tracked items</th><td>50</td><td>Unlimited</td><td>Unlimited</td></tr><tr><th scope="row">Daily prep list</th><td><span class="yes"><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span class="sr">Included</span></span></td><td><span class="yes"><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span class="sr">Included</span></span></td><td><span class="yes"><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span class="sr">Included</span></span></td></tr><tr><th scope="row">Waste log</th><td><span class="yes"><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span class="sr">Included</span></span></td><td><span class="yes"><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span class="sr">Included</span></span></td><td><span class="yes"><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span class="sr">Included</span></span></td></tr><tr><th scope="row">Par-level alerts</th><td><span class="no"><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-minus"/></svg><span class="sr">Not included</span></span></td><td><span class="yes"><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span class="sr">Included</span></span></td><td><span class="yes"><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span class="sr">Included</span></span></td></tr><tr><th scope="row">Supplier order drafts</th><td><span class="no"><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-minus"/></svg><span class="sr">Not included</span></span></td><td><span class="yes"><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span class="sr">Included</span></span></td><td><span class="yes"><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span class="sr">Included</span></span></td></tr><tr><th scope="row">Recipe costing</th><td><span class="no"><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-minus"/></svg><span class="sr">Not included</span></span></td><td><span class="yes"><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span class="sr">Included</span></span></td><td><span class="yes"><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span class="sr">Included</span></span></td></tr><tr><th scope="row">Roles and permissions</th><td><span class="no"><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-minus"/></svg><span class="sr">Not included</span></span></td><td><span class="no"><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-minus"/></svg><span class="sr">Not included</span></span></td><td><span class="yes"><svg class="ico " width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span class="sr">Included</span></span></td></tr><tr><th scope="row">Support</th><td>Community</td><td>Email</td><td>Priority</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-tint" id="testimonials">
+  <div class="wrap">
+    <div class="sec-head " data-reveal><h2>What customers say</h2><p class="lede">Nothing here is real yet. These are empty slots for quotes you have permission to publish.</p></div>
+    <ul class="grid3 quotes">
+      <li class="quote" data-reveal data-d="0"><p class="pill sample">Sample quote: replace with a real one</p><blockquote><p>Add one honest sentence about the result a customer got.</p></blockquote><div class="who"><svg class="ico av-ico" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-user"/></svg><div><strong>Customer name</strong><span>Role, business</span></div></div></li><li class="quote" data-reveal data-d="1"><p class="pill sample">Sample quote: replace with a real one</p><blockquote><p>Name the specific thing that got easier, in their words.</p></blockquote><div class="who"><svg class="ico av-ico" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-user"/></svg><div><strong>Customer name</strong><span>Role, business</span></div></div></li><li class="quote" data-reveal data-d="2"><p class="pill sample">Sample quote: replace with a real one</p><blockquote><p>Use a number only if they gave it to you.</p></blockquote><div class="who"><svg class="ico av-ico" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-user"/></svg><div><strong>Customer name</strong><span>Role, business</span></div></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="faq">
+  <div class="wrap narrow">
+    <div class="sec-head " data-reveal><h2>Questions, answered</h2></div>
+    <div class="faq" data-reveal>
+      <details><summary>Do I need to change how my kitchen works?<span class="pm" aria-hidden="true"></span></summary><p>No. Prepwell starts from the menu and the stock you already count. Most kitchens keep their own habits and let the list handle the arithmetic.</p></details><details><summary>What does it connect to?<span class="pm" aria-hidden="true"></span></summary><p>Sales, bookings, accounting and supplier order sheets are the first connectors. You can also paste from a spreadsheet and export back out.</p></details><details><summary>Who can see the costs?<span class="pm" aria-hidden="true"></span></summary><p>On the Group plan, roles decide who sees prices and margins. On other plans everyone on the account sees the same screens.</p></details><details><summary>Can I try it before paying?<span class="pm" aria-hidden="true"></span></summary><p>Yes. The Pantry plan is free for one kitchen, and paid plans can be cancelled from the account page at any time.</p></details><details><summary>Where is my data stored?<span class="pm" aria-hidden="true"></span></summary><p>Replace this answer with your own region, retention period and export options. This template does not store anything.</p></details><details><summary>What happens when the waitlist form is submitted?<span class="pm" aria-hidden="true"></span></summary><p>In this template nothing is sent. The form shows the payload it would post. Wire it to your own endpoint in assets/app.js.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec cta" id="waitlist">
+  <div class="wrap narrow">
+    <div class="cta-card" data-reveal>
+      <h2>Get the morning list before everyone else does</h2>
+      <p class="lede">Leave your email and we will write when your kitchen can start.</p>
+      <form class="wl" data-waitlist novalidate>
+        <div class="field">
+          <label for="wl-email">Work email</label>
+          <input id="wl-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@yourkitchen.com" aria-describedby="wl-email-err" required>
+          <p class="err" id="wl-email-err" data-error="email"></p>
+        </div>
+        <div class="field">
+          <label for="wl-size">Kitchens you run</label>
+          <select id="wl-size" name="size" aria-describedby="wl-size-err" required>
+            <option value="">Choose one</option>
+            <option>1</option><option>2 to 5</option><option>6 or more</option>
+          </select>
+          <p class="err" id="wl-size-err" data-error="size"></p>
+        </div>
+        <button class="btn btn-ink btn-lg" type="submit">Join the waitlist</button>
+        <p class="status" role="status" data-status></p>
+      </form>
+      <div class="result" data-result hidden><pre></pre></div>
+      <noscript><p class="sample-note center">The form needs JavaScript. Without it, email hello@example.com.</p></noscript>
+      <p class="fine">Template form: nothing leaves this page.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="index.html" aria-label="Prepwell home"><svg class="mark" width="28" height="28" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="9" fill="var(--accent)"/><path d="M11 24V8.5h5.2a4.6 4.6 0 0 1 0 9.2H11" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M20.5 7.5c3 .3 4.6 2.3 4.6 4.8-3 0-4.9-1.7-4.6-4.8Z" fill="#fff" opacity=".9"/></svg><span>Prepwell</span></a>
+      <p>Placeholder product for the starter-saas-landing template.</p>
+    </div>
+    <nav aria-label="Product"><h2>Product</h2><ul><li><a href="index.html#features">Features</a></li><li><a href="index.html#how">How it works</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="changelog.html">Changelog</a></li></ul></nav><nav aria-label="Company"><h2>Company</h2><ul><li><a href="mailto:hello@example.com">Contact</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li></ul></nav><nav aria-label="Template"><h2>Template</h2><ul><li><a href="https://github.com/Tech-Realm/starter-saas-landing" rel="noopener">Source on GitHub</a></li><li><a href="https://github.com/Tech-Realm/starter-saas-landing#make-it-yours" rel="noopener">Make it yours</a></li></ul></nav>
+  </div>
+  <div class="wrap foot-base"><p>&copy; 2026 Prepwell. Template placeholder, not a real company.</p></div>
+</footer>
+<script src="content.js" defer></script>
+<script src="assets/logic.js" defer></script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
