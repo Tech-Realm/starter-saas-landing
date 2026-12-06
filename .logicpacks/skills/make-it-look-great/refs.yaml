@@ -1,0 +1,60 @@
+version: 1
+kind: project
+code:
+  - id: tokens
+    path: assets/site.css
+    symbol: bg
+    lines: [19, 43]
+    sha256: 044787c60e5538b7547fde7b5f1a077311ed2997b01d0b4966ef37bc70d1d6a0
+    role: config
+  - id: hero-layout
+    path: assets/site.css
+    symbol: position
+    lines: [151, 167]
+    sha256: a2cff373d5167607c5234ebc9ee01cb44ae64cc7a07a0c8c45864ed26e572a2c
+    role: config
+  - id: hero-mock
+    path: scripts/build.js
+    symbol: heroMock
+    lines: [76, 116]
+    sha256: 356bd5dab4ed24c174b0b0f17b0e5ddafcb6707e618e46fd7b3c2f77a07a2af9
+    role: renders
+  - id: reveal-motion
+    path: assets/site.css
+    symbol: opacity
+    lines: [401, 407]
+    sha256: caa35d41ced520c5679ec97457630e1dbc6295c08b01a8c2fe8bdf34fd163c2f
+    role: config
+  - id: price-logic
+    path: assets/logic.js
+    symbol: priceFor
+    lines: [14, 26]
+    sha256: d3d5e36b2842796623c0ba197c2769121492318b7d69941cba4d373e3159800b
+    role: other
+  - id: waitlist-form
+    path: assets/app.js
+    symbol: form
+    lines: [92, 125]
+    sha256: 168801e9c58621ddbb94a1dcaaa29038962b088968b18ae6a156b1ba13843105
+    role: handler
+  - id: plans-content
+    path: content.js
+    symbol: pricing
+    lines: [160, 212]
+    sha256: bc7f99d0b5b93c38bba9802e6741a803aab071dd8c736f3084b05d0a2610e40c
+    role: config
+screens:
+  - route: /
+    file: index.html
+    line: 1
+flows:
+  - name: restyle the landing page
+    steps: ["edit content.js or assets/site.css", "npm run build", "./dev.sh", "open http://127.0.0.1:5370 at 1440 and 390 wide", "npm test"]
+    demo:
+      start: ./dev.sh
+      url: http://127.0.0.1:5370/
+      action: submit the waitlist form with any email and a kitchen count
+      expect: "status line says nothing was sent and the request body is shown, no network request"
+services: []
+verify:
+  - npm test

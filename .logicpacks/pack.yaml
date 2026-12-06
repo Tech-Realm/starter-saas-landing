@@ -1,0 +1,15 @@
+protocol: "1.1"
+kind: repo
+name: starter-saas-landing
+summary: Static SaaS product landing page (hero with HTML product mock, features, pricing toggle and comparison, FAQ, waitlist form, changelog). One content file, light and dark, no build dependencies, no keys.
+repo:
+  url: "https://github.com/Tech-Realm/starter-saas-landing"
+  default_branch: main
+run:
+  start: "python3 -m http.server ${PORT} --bind 127.0.0.1"
+  port: 5370
+  health_url: "http://127.0.0.1:${PORT}/"
+  health_timeout: 10
+services: []
+rules: rules.yaml
+private_part: false
